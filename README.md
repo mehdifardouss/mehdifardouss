@@ -1,5 +1,5 @@
 
-<div align="center">
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:0891b2&height=200&section=header&text=Mehdi%20Fardouss&fontSize=56&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Web%20Developer&descSize=22&descAlignY=62" width="100%" alt="Mehdi Fardouss - Full-Stack Web Developer" />
 
