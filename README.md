@@ -27,17 +27,18 @@ Centres d'intérêt : développement web, développement logiciel, design UI/UX 
 
 <br/>
 
-## Technologies
+## Technologies maîtrisées
 
 | Catégorie | Technologies |
 |:--|:--|
-| **Langages** | <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,bootstrap&theme=dark" alt="HTML, CSS, Bootstrap" /> |
+| **Langages** | <img src="https://skillicons.dev/icons?i=js,php,c,cpp&theme=dark" alt="JavaScript, PHP, C, C++" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind&theme=dark" alt="HTML, CSS, Bootstrap, Tailwind CSS" /> |
+| **Bases de données** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL, MongoDB" /> SQL |
+| **Conteneurisation** | <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" /> |
 | **Outils de développement** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" /> |
-| **Gestion de projet** | <img src="https://skillicons.dev/icons?i=jira&theme=dark" alt="Jira" /> <img src="https://raw.githubusercontent.com/mehdifardouss/mehdifardouss/main/assets/badges/t-scrum.svg" alt="Scrum" /> <img src="https://raw.githubusercontent.com/mehdifardouss/mehdifardouss/main/assets/badges/t-agile.svg" alt="Agile" /> |
+| **Gestion de projet** | <img src="https://skillicons.dev/icons?i=jira&theme=dark" alt="Jira" /> Scrum, Agile |
 | **UI / UX** | <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" /> |
-| **Déploiement** | <img src="https://skillicons.dev/icons?i=vercel,netlify&theme=dark" alt="Vercel, Netlify" /> |
-| **Outils complémentaires** | <img src="https://raw.githubusercontent.com/mehdifardouss/mehdifardouss/main/assets/badges/t-claude.svg" alt="Claude" /> |
+| **Déploiement** | <img src="https://skillicons.dev/icons?i=vercel,netlify&theme=dark" alt="Vercel, Netlify" /> |utils complémentaires** | <img src="https://raw.githubusercontent.com/mehdifardouss/mehdifardouss/main/assets/badges/t-claude.svg" alt="Claude" /> |
 
 <br/>
 
@@ -59,12 +60,11 @@ Centres d'intérêt : développement web, développement logiciel, design UI/UX 
 
 | Catégorie | Technologies |
 |:--|:--|
-| **Langages** | <img src="https://skillicons.dev/icons?i=php,python,c&theme=dark" alt="PHP, Python, C" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux,tailwind&theme=dark" alt="React, Redux, Tailwind CSS" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux&theme=dark" alt="React, Redux" /> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=laravel,nodejs&theme=dark" alt="Laravel, Node.js" /> |
-| **Bases de données** | <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" alt="MySQL, MongoDB" /> SQL |
+| **Langages** | <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /> |
 | **API & Tests** | <img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman" /> API REST |
-| **DevOps & Systèmes** | <img src="https://skillicons.dev/icons?i=docker,linux&theme=dark" alt="Docker, Linux" /> |
+| **DevOps & Systèmes** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" /> |
 
 <br/>
 
