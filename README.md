@@ -31,14 +31,12 @@ Centres d'intérêt : développement web, développement logiciel, design UI/UX 
 
 | Catégorie | Technologies |
 |:--|:--|
-| **Langages** | <img src="https://skillicons.dev/icons?i=js,php,c,cpp&theme=dark" alt="JavaScript, PHP, C, C++" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind&theme=dark" alt="HTML, CSS, Bootstrap, Tailwind CSS" /> |
-| **Bases de données** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL, MongoDB" /> SQL |
-| **Conteneurisation** | <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" /> |
-| **Outils de développement** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" /> <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=php&theme=dark" alt="PHP" /> <img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" /> <img src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" /> |
+| **Bases de données** | <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" /> <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" /> |
+| **Outils de développement** | <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /> <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /> <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" /> <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" /> <img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman" /> |
 | **Gestion de projet** | <img src="https://skillicons.dev/icons?i=jira&theme=dark" alt="Jira" /> Scrum, Agile |
-| **UI / UX** | <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" /> |
-| **Déploiement** | <img src="https://skillicons.dev/icons?i=vercel,netlify&theme=dark" alt="Vercel, Netlify" /> |utils complémentaires** | <img src="https://raw.githubusercontent.com/mehdifardouss/mehdifardouss/main/assets/badges/t-claude.svg" alt="Claude" /> |
+| **Déploiement** | <img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel" /> <img src="https://skillicons.dev/icons?i=netlify&theme=dark" alt="Netlify" /> |
 
 <br/>
 
