@@ -61,10 +61,12 @@ Centres d'intérêt : développement web, développement logiciel, design UI/UX 
 | Catégorie | Technologies |
 |:--|:--|
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,redux&theme=dark" alt="React, Redux" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=laravel,nodejs&theme=dark" alt="Laravel, Node.js" /> |
-| **Langages** | <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /> |
-| **API & Tests** | <img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman" /> API REST |
-| **DevOps & Systèmes** | <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=laravel,nodejs,express&theme=dark" alt="Laravel, Node.js, Express" /> |
+| **Langages** | <img src="https://skillicons.dev/icons?i=typescript,python,rust&theme=dark" alt="TypeScript, Python, Rust" /> |
+| **Bases de données** | <img src="https://skillicons.dev/icons?i=redis&theme=dark" alt="Redis" /> |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=linux,aws&theme=dark" alt="Linux, AWS" /> |
+| **API & Tests** | <img src="https://skillicons.dev/icons?i=jest,vitest&theme=dark" alt="Jest, Vitest" /> API REST |
+| **Outils** | <img src="https://skillicons.dev/icons?i=npm,pnpm,bun,githubactions&theme=dark" alt="npm, pnpm, Bun, GitHub Actions" /> |
 
 <br/>
 
